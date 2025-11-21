@@ -340,3 +340,4 @@ components:
         userId: { type: string }
         newStatus:
           type: string
+
